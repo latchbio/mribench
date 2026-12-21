@@ -6,7 +6,7 @@ Tests whether AI agents can analyze real magnetic resonance imaging (MRI) examin
 
 ## Example tasks
 
-`sample_evals/` holds five example tasks in Harbor format. They use the same structure and content as benchmark questions.
+`sample_evals/` holds five example tasks similar to those from the benchmark.
 
 The graders and their tolerances, the held-out ground truth, and the input data are withheld from this release to prevent training contamination and to respect the source-data licenses.
 
